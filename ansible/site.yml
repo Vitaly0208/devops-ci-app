@@ -2,10 +2,6 @@
 - name: Configure and deploy devops VM
   hosts: vm
   become: true
-  pre_tasks:
-    - name: Simulate deploy failure for PR11
-      ansible.builtin.fail:
-        msg: "PR11 demo: intentional Ansible deploy failure"
   roles:
     - base
     - ssh
